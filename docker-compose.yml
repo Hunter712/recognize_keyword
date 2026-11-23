@@ -1,0 +1,9 @@
+services:
+  tg-parser:
+    build: .
+    container_name: tg_parser_app
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
